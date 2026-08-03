@@ -9,14 +9,14 @@ I specialize in object detection, custom PyTorch architectures, and computer vis
 - **Languages:** Python, C, Java
 - **Frameworks & Libraries:** PyTorch, OpenCV, NumPy, Matplotlib, Ultralytics
 - **Architectures:** YOLO (v1–v13, v26), CNNs, Feature Pyramids, Decoupled Heads
-- **Tools:** Google Colab, Git, GitHub, Eclipse, Apache Tomcat
+- **Tools:** Google Colab, Git, GitHub, VS Code, Jupyter Notebook
 
 ---
 
 ## 🚀 Featured Projects
 
 ### 🧠 [YOLO Architectures from Scratch (PyTorch)](https://github.com/zakwanmunawar)
-- Built pure PyTorch implementations of the complete YOLO lineage (v1, v8, v9, v10, v11, v12, v13, v26).
+- Built pure PyTorch implementations of the complete YOLO lineage (v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v26).
 - Implemented custom building blocks including C2f, GELAN, PSA, FlashAttention Area-Attention, and HyperACE context modules.
 
 ### 🛸 [Drone Computer Vision System](https://github.com/zakwanmunawar)
@@ -32,4 +32,4 @@ I specialize in object detection, custom PyTorch architectures, and computer vis
 
 ---
 
-📫 **Reach Me:** [LinkedIn](https://linkedin.com) | **Email:** zakwanmunawar@gmail.com
+📫 **Reach Me:** linked.com/in/mohammed-zakwan-m | Email: zakwan1292003@gmail.com

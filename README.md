@@ -16,7 +16,7 @@ I specialize in object detection, custom PyTorch architectures, and computer vis
 ## 🚀 Featured Projects
 
 ### 🧠 [YOLO Architectures from Scratch (PyTorch)](https://github.com/zakwanmunawar)
-- Built pure PyTorch implementations of the complete YOLO lineage (v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v26).
+- Built pure PyTorch implementations of the complete YOLO lineage (v1, v2, v7, v8, v9, v10, v11, v12, v13, v26).
 - Implemented custom building blocks including C2f, GELAN, PSA, FlashAttention Area-Attention, and HyperACE context modules.
 
 ### 🛸 [Drone Computer Vision System](https://github.com/zakwanmunawar)

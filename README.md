@@ -6,7 +6,7 @@ I specialize in object detection, custom PyTorch architectures, and computer vis
 ---
 
 ## 🛠 Tech Stack
-- **Languages:** Python, C, Java
+- **Languages:**  Python (Proficient), C, Java, SQL, JavaScript, HTML/CSS (Fundamentals)
 - **Frameworks & Libraries:** PyTorch, OpenCV, NumPy, Matplotlib, Ultralytics
 - **Architectures:** YOLO (v1–v13, v26), CNNs, Feature Pyramids, Decoupled Heads
 - **Tools:** Google Colab, Git, GitHub, VS Code, Jupyter Notebook
